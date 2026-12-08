@@ -13,6 +13,7 @@ __pycache__/
 *.zip
 *.csv
 data/
+kaggle.json
 
 # VS Code
 .vscode/
