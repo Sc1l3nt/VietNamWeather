@@ -1,0 +1,18 @@
+# Môi trường ảo
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Biến môi trường, khóa bí mật
+.env
+
+# Dữ liệu lớn
+*.zip
+*.csv
+data/
+
+# VS Code
+.vscode/
