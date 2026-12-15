@@ -1,6 +1,4 @@
 import pandas as pd
-path= 'Data/raw_data'
-name1='weather_2021.csv'
+from MyLib import PATH
 
-df1=pd.read_csv(f'{path}/{name1}')
-print(df1.isna().sum())
+print(PATH)
