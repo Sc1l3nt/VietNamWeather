@@ -1,6 +1,6 @@
-import MyLib
+import pandas as pd
+path= 'Data/raw_data'
+name1='weather_2021.csv'
 
-link="https://www.kaggle.com/datasets/nguyentranggggg/raw-data-for-vietnam-meteorological-weather"
-path=MyLib.loading_dataset(link)
-file_names=MyLib.list_file()
-print(file_names)
+df1=pd.read_csv(f'{path}/{name1}')
+print(df1.isna().sum())
