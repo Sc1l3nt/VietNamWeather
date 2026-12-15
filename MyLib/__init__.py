@@ -6,9 +6,9 @@ _DATASET="nguyentranggggg/raw-data-for-vietnam-meteorological-weather"
 PATH=_kaggle.RAW_DIR
 
 _kaggle.loading_dataset(_DATASET, PATH)
-LIST_FILE=_kaggle.list_file()
+FILES=_kaggle.list_file()
 
-__all__=["PATH", "LIST_FILE"]
+__all__=["PATH", "FILES"]
 
 if __name__=='__main__':
     pass
